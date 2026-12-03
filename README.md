@@ -20,7 +20,7 @@ python3 main.py --self-test      # checks the 1–280 character gate, prints the
 python3 main.py --dest out.txt   # writes it somewhere else instead
 ```
 
-Fourteen candidate lines were drafted and weighed against the judge brief (the microwave's excuse first, then surprise, deadpan nerve, one-line economy, the appliance's own voice) and the one-liner top-3 bar of about 0.71; the drafts and why each lost are documented in `main.py`. The pick beat the spin-class line (two jokes competing), the visiting-soup line (never names the spinning), the beep line (self-delusion with no spinning in it) and the record line (a soft landing) — and avoids the field's stock lines: no magnetron calling in sick, no lazy Susan, no merry-go-round, no "job description", no plate-lap counting, no defrost, no tour of the interior.
+Fourteen candidate lines were drafted by the first re-entry worker and three more added by the retry worker, and weighed against the judge brief (the microwave's excuse first, then surprise, deadpan nerve, one-line economy, the appliance's own voice) and the one-liner top-3 bar of about 0.71; the drafts and why each lost are documented in `main.py`. The pick beat the spin-class line (two jokes competing), the visiting-soup line (never names the spinning), the beep line (self-delusion with no spinning in it), the record line (a soft landing), the menu line (a pun, softer close), the subscription line (a second joke that leaves the kitchen) and the timer line (a wobbling premise, softer close) — and avoids the field's stock lines: no magnetron calling in sick, no lazy Susan, no merry-go-round, no "job description", no plate-lap counting, no defrost, no tour of the interior.
 
 ## Referral
 

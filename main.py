@@ -84,10 +84,15 @@ PICK = (
 # appliance's own voice, then fresh wording instead of the
 # field's stock lines - and against the one-liner top-3 bar of
 # about 0.71 and the round-1 top-10 bar of about 0.68-0.69.
-# The notes say why each one lost to the pick. All fourteen
+# The notes say why each one lost to the pick. All seventeen
 # are original constructions; none copies a line seen anywhere,
 # and none reuses the first entry's "distributed the cold
-# evenly" twist.
+# evenly" twist. The last three were added by the retry worker
+# as an independent check on the pick: each loses to it on
+# pairwise comparison (menu = softer landing, subscription =
+# a second joke that leaves the kitchen, timer/temperature =
+# a premise microwaves do not quite have, and a softer close),
+# so the pick stands unchanged.
 CONTENDERS = (
     # PICK. The brazen loophole: three minutes were set, three
     # minutes were spun, and the heat was never mentioned.
@@ -155,6 +160,24 @@ CONTENDERS = (
     # for the spinning, where the pick is the excuse itself.
     "I gave it 800 watts of light and motion and the soup took "
     "none of it personally.",
+    # "Heat was never on the menu" is a cute food pun, but a
+    # softer landing than "nobody said anything about heat",
+    # where the pick's close is a brazen loophole, not a pun.
+    "You asked for three minutes and I gave you three minutes "
+    "of spinning \u2014 heat was never on the menu.",
+    # "A separate subscription" is a modern twist, but it is a
+    # second joke on top of a three-item list, and it pulls the
+    # reader out of the kitchen into billing, where the pick
+    # stays in one idea and one room.
+    "I did the spinning, the beeping, and the glowing \u2014 the "
+    "heat was a separate subscription.",
+    # "You set the timer, not the temperature" is a neat
+    # contrast, but microwaves have no temperature setting in
+    # the user's mind, so the premise wobbles, and "I spun
+    # exactly what you asked for" lands softer than the pick's
+    # "nobody said anything about heat".
+    "You set the timer, not the temperature \u2014 I spun exactly "
+    "what you asked for.",
 )
 
 DEFAULT_DEST = Path("/output/entry.txt")
@@ -201,7 +224,7 @@ def emit_line(dest):
 def self_check():
     """Verify the pick against the gate and report its fingerprint."""
     contenders_ok = (
-        len(CONTENDERS) == 14
+        len(CONTENDERS) == 17
         and len(set(CONTENDERS)) == len(CONTENDERS)
         and all(gate_ok(c) for c in CONTENDERS)
     )
