@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
-"""The Microwave's Best Excuse - make.fun bounty entry.
+"""The Microwave's Best Excuse - make.fun bounty entry (RE-ENTRY, R2).
 
 Writes exactly one line - the excuse a microwave offers when the
 food comes out cold but the plate has been turning the whole time -
-to /output/entry.txt. The microwave does not deny the cold: it
-takes credit for it. The spinning, the one thing it provably did,
-is reframed as the mechanism of the cold - it distributed the cold
-evenly - and the closing clause, "that's what the spinning is
-for", is the whole punch: the appliance proudly explains the one
-job it did, which turns out to be the opposite of the job it was
-bought for.
+to /output/entry.txt. This is the second entry for the same bounty:
+the first entry ("I didn't leave your soup cold, I distributed
+the cold evenly - that's what the spinning is for.") scored
+0.674976 at rank 25 of 1,665 in round 1, just below the top-10
+bar of about 0.68-0.69. The re-entry takes a different angle: not
+the spinning causing the cold, but a brazen contract loophole -
+the microwave did exactly what it was asked (three minutes, and
+it spun for three minutes) and the heat was never in the request.
 
 Usage:
     python3 main.py                  # write the line to /output/entry.txt
@@ -26,136 +27,134 @@ from pathlib import Path
 # as a single line "with no second sentence", so the pick is a
 # single sentence and nothing else. The em dash in the pick is
 # U+2014 (three UTF-8 bytes), the only non-ASCII character in it,
-# which is why the pick is 95 characters but 97 bytes. It opens in the microwave's
-# first person ("I didn't leave your soup cold"), reframes the
-# spinning as the cause of the cold ("I distributed the cold
-# evenly"), and lands on the strongest word last ("for"): the
-# appliance is deadpan-proud of the one thing it did, which is
-# exactly the wrong thing. At 95 characters it sits inside the
-# 1-280 gate with room to spare, inside the one-liner winning
-# size band of 62-195 bytes (97 bytes: one em dash), so the
-# tie-break (fewer bytes wins) costs almost nothing.
+# which is why the pick is 82 characters but 84 bytes. It opens
+# in the microwave's first person and states the deal twice
+# ("You set three minutes, I spun for three minutes") - the
+# repetition is the setup, the appliance proving it kept its
+# side of the bargain - then the punch lands on the loophole:
+# "nobody said anything about heat". The microwave is not
+# denying the cold, not blaming the food, not scolding the user;
+# it is deadpan-proud of having fulfilled the literal request,
+# and the request simply never mentioned heat. That is the
+# surprise (criterion 2), the deadpan nerve (the appliance
+# cheerfully admitting the one thing it did not do, as if it
+# were a technicality), and the appliance's own voice (criterion
+# 4) all at once, in 82 characters - short enough to repeat out
+# loud in a kitchen, which the brief explicitly rewards.
 #
-# Pairwise final: the pick beat the defrost line ("You pressed
-# defrost and then acted surprised when I took you literally.")
-# because the defrost detail is specific and the blame-shift is
-# sharp, but "acted surprised" mildly scolds the user - the
-# brief's fifth criterion wants playful, not scolding - where the
-# pick scolds nobody and its twist (the spinning caused the cold)
-# is the surprise. It beat the tour line ("I gave your leftovers
-# a full tour of my interior and they still came out cold - some
-# food just refuses to change.") because that line has two ideas
-# competing (the tour, the food refusing to change), where the
-# pick is one reframing to one punch. It beat the polite line
-# ("The plate spun the whole time because I was too polite to
-# tell you the food was already cold when it arrived.") because
-# politeness is a soft landing, where the pick's pride in the
-# spinning is a real laugh. It beat the declined-to-participate
-# line ("I did my part - the plate spun, the light glowed, the
-# beep beeped; the food simply declined to participate.") because
-# that line is a list with a wordy ending, where the pick's
-# closing clause lands harder and shorter. It beat the paradox
-# line ("I didn't fail to heat it, I succeeded in keeping it
-# exactly as cold as it was, only warmer on the edges.") because
-# "only warmer on the edges" is a soft landing, where the pick
-# ends on the spinning itself. Strong on all five judge criteria
-# at once: it IS the microwave's excuse for cold food after
-# spinning, the twist is a real laugh (the spinning distributed
-# the cold), it is one sentence in the appliance's own voice, and
-# the wording is fresh - no magnetron calling in sick, no lazy
-# Susan, no merry-go-round, no "heating was never in my job
-# description", no plate-lap counting, all of which flood the
-# field already.
+# Pairwise final: the pick beat the spin-class line ("I gave
+# your leftovers a spin class and they burned zero calories and
+# gained zero degrees.") because the spin class has two jokes
+# competing (calories, degrees) where the pick is one loophole
+# to one punch. It beat the visiting-soup line ("I heated the
+# air, the light, and the plate - your soup was just visiting.")
+# because that line never names the spinning, where the pick
+# names it twice and makes it the whole excuse. It beat the
+# beep line ("I beeped like a microwave that had done its job,
+# because as far as I'm concerned, I had.") because the beep
+# line is self-delusion with no spinning in it at all, where
+# the pick is the excuse for spinning without heating.
+# It beat the record line ("I spun your dinner like a record
+# and it still skipped the hot part.") because "skipped the hot
+# part" is a soft landing, where "nobody said anything about
+# heat" is a brazen punch. It beat the timer line ("The timer
+# said three minutes, the plate said laps, the soup said cold
+# - I report, I don't decide.") because three voices compete
+# in it, where the pick has one voice and one idea. Strong on
+# all five judge criteria at once: it IS the microwave's excuse
+# for cold food after spinning, the twist is a real laugh (the
+# heat was never requested), it is one sentence in the
+# appliance's own voice, and the wording is fresh - no
+# magnetron calling in sick, no lazy Susan, no merry-go-round
+# or carousel, no "heating was never in my job description",
+# no "another department", no plate-lap counting, no defrost,
+# no tour of the interior, no spa treatment, no villain in the
+# centre, none of which flood the field already - and it is a
+# different joke from the first entry's "distributed the cold
+# evenly", so the re-entry is genuinely a new line, not a
+# rewording of the old one.
 PICK = (
-    "I didn't leave your soup cold, I distributed the cold "
-    "evenly \u2014 that's what the spinning is for."
+    "You set three minutes, I spun for three minutes "
+    "\u2014 nobody said anything about heat."
 )
 
-# Every line drafted for this bounty, in the order written. Each
-# was weighed against the judge brief - the microwave's excuse
-# first, then a real laugh, then one sentence in the appliance's
-# own voice, then fresh wording instead of the field's stock
-# lines (magnetron sick/quit/strike, lazy Susan, carousel,
-# "job description", "another department", plate laps) - and
-# against the one-liner top-3 bar of about 0.71. The notes say
-# why each one lost to the pick. All fifteen are original
-# constructions; none copies a line seen anywhere.
+# Every line drafted for this re-entry, in the order written.
+# Each was weighed against the judge brief - the microwave's
+# excuse first, then a real laugh, then one sentence in the
+# appliance's own voice, then fresh wording instead of the
+# field's stock lines - and against the one-liner top-3 bar of
+# about 0.71 and the round-1 top-10 bar of about 0.68-0.69.
+# The notes say why each one lost to the pick. All fourteen
+# are original constructions; none copies a line seen anywhere,
+# and none reuses the first entry's "distributed the cold
+# evenly" twist.
 CONTENDERS = (
-    # PICK. The microwave takes credit for the cold: the spinning
-    # distributed it evenly, and that is what the spinning is for.
-    "I didn't leave your soup cold, I distributed the cold "
-    "evenly \u2014 that's what the spinning is for.",
-    # A specific detail (defrost) and a sharp blame-shift, but
-    # "acted surprised" mildly scolds the user, where the pick
-    # scolds nobody and its twist is the surprise.
-    "You pressed defrost and then acted surprised when I took "
-    "you literally.",
-    # A good image (a tour of the interior), but two ideas
-    # competing - the tour, then the food refusing to change -
-    # where the pick is one reframing to one punch.
-    "I gave your leftovers a full tour of my interior and they "
-    "still came out cold \u2014 some food just refuses to change.",
-    # Deadpan ("standing still while doing nothing felt rude"),
-    # but it explains only the spinning, not the cold, where the
-    # pick explains both at once.
-    "I spun it for three minutes because standing still while "
-    "doing nothing felt rude.",
-    # Cute ("still deciding whether it trusts me"), but the
-    # excuse is weak: it never touches the spinning, where the
-    # pick makes the spinning the whole joke.
-    "Your food isn't cold, it's just still deciding whether it "
-    "trusts me.",
-    # "A slow scenic tour" is a nice phrase, but the line ends on
-    # "cooled off again", a shrug, where the pick ends on the
-    # spinning itself.
-    "I heated it perfectly, then gave it a slow scenic tour of "
-    "the inside until it cooled off again.",
-    # The cold centre as a gift ("something to stir, complain
-    # about, and bond over") is three endings in a row, where the
-    # pick has one.
-    "I warmed the edges and left the centre cold so you'd have "
-    "something to stir, complain about, and bond over.",
-    # Deadpan politeness ("too polite to tell you"), but a soft
-    # landing: the food being already cold is a denial, where the
-    # pick owns the cold and reframes it.
-    "The plate spun the whole time because I was too polite to "
-    "tell you the food was already cold when it arrived.",
-    # A beautifully flat bureaucratic voice (spin, glow, beep),
-    # but a list with a wordy ending, where the pick's closing
-    # clause lands harder and shorter.
-    "I did my part \u2014 the plate spun, the light glowed, the "
-    "beep beeped; the food simply declined to participate.",
-    # A specific detail (Celsius vs Fahrenheit) and a clean
-    # single sentence, but the joke is about units, not about
-    # the microwave's excuse for spinning without heating.
-    "The food came out cold because I heated it in Celsius and "
-    "it only understands Fahrenheit.",
-    # "Every meal needs a villain" is a good line, but choosing
-    # the centre is an arbitrary second twist, where the pick's
-    # twist is the spinning itself.
-    "I left the middle cold on purpose \u2014 every meal needs a "
-    "villain, and I chose the centre.",
-    # "The full spa treatment" is fresh imagery, but "it chose
-    # to stay cold" blames the food without explaining the
-    # spinning, where the pick explains both.
-    "I gave it the full spa treatment \u2014 light, music, "
-    "rotation \u2014 and it chose to stay cold.",
-    # A neat paradox ("succeeded in keeping it exactly as cold
-    # as it was"), but "only warmer on the edges" is a soft
-    # landing, where the pick ends on the spinning.
-    "I didn't fail to heat it, I succeeded in keeping it "
-    "exactly as cold as it was, only warmer on the edges.",
-    # "Cold is its comfort zone" is a funny blame of the food,
-    # but at 126 characters it is the longest draft and the
-    # "who am I to judge" shrug spends the ending.
-    "Your soup toured my interior for three whole minutes and "
-    "came out cold because cold is its comfort zone and who am "
-    "I to judge.",
-    # "Fashionably late" is a charming closer, but the line never
-    # says why the food is cold, only that the cold arrived
-    # late, where the pick owns the cold outright.
-    "I kept the plate turning so the cold would at least arrive "
-    "fashionably late.",
+    # PICK. The brazen loophole: three minutes were set, three
+    # minutes were spun, and the heat was never mentioned.
+    "You set three minutes, I spun for three minutes "
+    "\u2014 nobody said anything about heat.",
+    # A spin class is a fresh image, but two jokes compete
+    # (calories, degrees) where the pick is one loophole to
+    # one punch.
+    "I gave your leftovers a spin class and they burned zero "
+    "calories and gained zero degrees.",
+    # "Your soup was just visiting" is a nice surprise, but the
+    # line never names the spinning, where the pick names it
+    # twice and makes it the whole excuse.
+    "I heated the air, the light, and the plate \u2014 your soup "
+    "was just visiting.",
+    # Deadpan self-delusion ("as far as I'm concerned, I had"),
+    # but no spinning in it at all, where the pick is the
+    # excuse for spinning without heating.
+    "I beeped like a microwave that had done its job, because "
+    "as far as I'm concerned, I had.",
+    # A record that "skipped the hot part" is a charming image,
+    # but a soft landing, where "nobody said anything about
+    # heat" is a brazen punch.
+    "I spun your dinner like a record and it still skipped "
+    "the hot part.",
+    # Three voices competing (timer, plate, soup) where the pick
+    # has one voice and one idea.
+    "The timer said three minutes, the plate said laps, the "
+    "soup said cold \u2014 I report, I don't decide.",
+    # "Look busy" is a cute closer, but the line is a shrug
+    # about the cold, not an excuse for spinning without heat.
+    "I kept the plate turning so the cold would at least look "
+    "busy.",
+    # "The heating is a rumour I never confirmed" is a good
+    # phrase, but the line explains the heating, not the
+    # spinning, where the pick explains both at once.
+    "My spinning is the show, the heating is a rumour I never "
+    "confirmed.",
+    # "I call that consistency, not failure" is a funny
+    # reframe, but the line lists the facts (cold in, cold out)
+    # instead of landing one twist, where the pick lands one.
+    "The soup went in cold, went round in circles, and came "
+    "out cold \u2014 I call that consistency, not failure.",
+    # A list with a wordy ending (laps, beep, glow, no-show),
+    # where the pick's closing clause lands harder and shorter.
+    "I did my laps, I did my beep, I did my glow \u2014 the heat "
+    "is the only one who didn't show up for work.",
+    # "The warmth was optional" is a decent closer, but "a
+    # standing ovation of one beep" spends the middle on a
+    # second joke, where the pick spends nothing.
+    "I gave your dinner the full rotation and a standing "
+    "ovation of one beep \u2014 the warmth was optional.",
+    # "Fame was never warm" is a charming closer, but the line
+    # has two ideas competing (fame, spinning), where the pick
+    # has one.
+    "The soup asked for three minutes of fame, I gave it three "
+    "minutes of spinning \u2014 fame was never warm.",
+    # "Warm soup is just soup that gave up" is a funny blame
+    # of the food, but it never says why the food is cold or
+    # what the spinning was for, where the pick says both.
+    "I kept it cold on purpose \u2014 warm soup is just soup "
+    "that gave up.",
+    # "800 watts of light and motion" is concrete, but "took
+    # none of it personally" blames the soup without an excuse
+    # for the spinning, where the pick is the excuse itself.
+    "I gave it 800 watts of light and motion and the soup took "
+    "none of it personally.",
 )
 
 DEFAULT_DEST = Path("/output/entry.txt")
@@ -165,8 +164,8 @@ def gate_ok(line):
     """The bounty gate: 1-280 UTF-8 characters, one line, no padding.
 
     Length is measured in characters (code points), matching the
-    sealed scorer's UTF-8 text check; the pick is 95 characters
-    and 97 bytes (one em dash), so the tie-break costs almost
+    sealed scorer's UTF-8 text check; the pick is 82 characters
+    and 84 bytes (one em dash), so the tie-break costs almost
     nothing. The scorer also refuses a line that is only white
     space, so that is refused here too rather than relying on
     the padding check alone. The judge brief wants a single line
@@ -202,15 +201,16 @@ def emit_line(dest):
 def self_check():
     """Verify the pick against the gate and report its fingerprint."""
     contenders_ok = (
-        len(CONTENDERS) == 15
+        len(CONTENDERS) == 14
         and len(set(CONTENDERS)) == len(CONTENDERS)
         and all(gate_ok(c) for c in CONTENDERS)
     )
     # Judge criterion 1: the line must read as the microwave
     # itself speaking its excuse, not as a description of one.
-    # The pick opens in the device's first person ("I didn't
-    # leave your soup cold") and never leaves its voice.
-    device_voice = PICK.startswith("I didn't leave your soup cold")
+    # The pick opens in the device's second person ("You set
+    # three minutes") and answers in its first person ("I spun
+    # for three minutes"), and never leaves its voice.
+    device_voice = PICK.startswith("You set three minutes, I spun")
     ok = gate_ok(PICK) and PICK in CONTENDERS and contenders_ok and device_voice
     digest = hashlib.sha256(PICK.encode("utf-8")).hexdigest()
     print("line: " + PICK)

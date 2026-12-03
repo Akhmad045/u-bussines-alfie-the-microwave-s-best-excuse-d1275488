@@ -1,16 +1,16 @@
-# The Microwave's Best Excuse — I Distributed the Cold Evenly
+# The Microwave's Best Excuse — Nobody Said Anything About Heat
 
 [![make.fun](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
 [![rank](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/Akhmad045/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/rank.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
 [![reward](https://make.fun/badge/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/Akhmad045/u-bussines-alfie-the-microwave-s-best-excuse-d1275488/reward.svg)](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488)
 
-A [make.fun](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488) bounty entry: the one-line excuse a microwave offers when the food comes out cold but the plate has been turning the whole time, written by `main.py` to `/output/entry.txt` — the microwave does not deny the cold, it takes credit for it: the spinning distributed the cold evenly, and that is what the spinning is for.
+A [make.fun](https://make.fun/bounty/u-bussines-alfie-the-microwave-s-best-excuse-d1275488) bounty entry: the one-line excuse a microwave offers when the food comes out cold but the plate has been turning the whole time, written by `main.py` to `/output/entry.txt` — a re-entry for round 2. The first entry ("I distributed the cold evenly") scored 0.674976 at rank 25 of 1,665 in round 1, just below the top-10 bar of about 0.68–0.69. This line takes a different angle: a brazen contract loophole — three minutes were set, three minutes were spun, and the heat was never in the request.
 
 ## The line
 
-> I didn't leave your soup cold, I distributed the cold evenly — that's what the spinning is for.
+> You set three minutes, I spun for three minutes — nobody said anything about heat.
 
-95 characters, 97 bytes, one sentence, no padding. The joke reframes the one thing the microwave provably did — the spinning — as the mechanism of the cold, and lands on the strongest word last: the appliance is deadpan-proud of the one job it did, which turns out to be the opposite of the job it was bought for.
+82 characters, 84 bytes, one sentence, no padding. The repetition is the setup — the appliance proving it kept its side of the bargain — and the punch is the loophole: the microwave did exactly what it was asked, and what it was asked simply never mentioned heat. Deadpan, playful, and short enough to repeat out loud in a kitchen.
 
 ## Run it
 
@@ -20,7 +20,7 @@ python3 main.py --self-test      # checks the 1–280 character gate, prints the
 python3 main.py --dest out.txt   # writes it somewhere else instead
 ```
 
-Fifteen candidate lines were drafted and weighed against the judge brief (the microwave's excuse first, then surprise, deadpan nerve, one-line economy, the appliance's own voice) and the one-liner top-3 bar of about 0.71; the drafts and why each lost are documented in `main.py`. The pick beat the defrost line (mildly scolding), the tour line (two ideas competing), the polite line (a soft landing) and the declined-to-participate line (a list with a wordy ending) — and avoids the field's stock lines: no magnetron calling in sick, no lazy Susan, no merry-go-round, no "job description", no plate-lap counting.
+Fourteen candidate lines were drafted and weighed against the judge brief (the microwave's excuse first, then surprise, deadpan nerve, one-line economy, the appliance's own voice) and the one-liner top-3 bar of about 0.71; the drafts and why each lost are documented in `main.py`. The pick beat the spin-class line (two jokes competing), the visiting-soup line (never names the spinning), the beep line (self-delusion with no spinning in it) and the record line (a soft landing) — and avoids the field's stock lines: no magnetron calling in sick, no lazy Susan, no merry-go-round, no "job description", no plate-lap counting, no defrost, no tour of the interior.
 
 ## Referral
 
